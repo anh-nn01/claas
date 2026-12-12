@@ -1,5 +1,5 @@
 # 🌱 CLAAS: Conditional LVLM-enabled Attribute-Aware Response Simulation for Public Health Education  
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-red)]([#](https://aclanthology.org/2026.emnlp-main.2007/))
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-red)](https://aclanthology.org/2026.emnlp-main.2007/)
 [![Website](https://img.shields.io/badge/Website-Project-purple)](#)
 
 <p align="center">
